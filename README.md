@@ -3,7 +3,7 @@
 # Daily Quotes
 
 Daily Quotes is a wearable watch application that displays random inspirational quotes built for
-**HarmonyOS NEXT wearable devices**, developed using **ArkTS**. It demonstrates ArkUI design and Local Preferences with
+**HarmonyOS wearable devices**, developed using **ArkTS**. It demonstrates ArkUI design and Local Preferences with
 favorite/unfavorite features.
 
 # Preview
